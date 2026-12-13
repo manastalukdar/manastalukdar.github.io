@@ -1,4 +1,4 @@
-Some products I have built and maintain.
+Some personal projects I am currently focussing on, when I can.
 
 ### <img src="https://vajradb.github.io/assets/logo-small.svg" alt="" width="32" height="32" loading="lazy" style="vertical-align: middle; margin-right: 0.4em"> [VajraDB](https://vajradb.github.io)
 
