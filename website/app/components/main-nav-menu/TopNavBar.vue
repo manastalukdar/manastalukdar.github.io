@@ -18,7 +18,7 @@
 <!--     <v-btn text icon @click="flipThemeMode">
       <TreeShakenIcon icon="mdi-theme-light-dark" />
     </v-btn> -->
-    <v-toolbar-items class="hidden-sm-and-down">
+    <v-toolbar-items class="hidden-md-and-down">
       <MainNavMenuBlog />
       <MainNavMenuAbout />
       <v-btn text :to="projects.projectsPath">
@@ -34,7 +34,7 @@
       <BookmarksNavButton />
     </v-toolbar-items>
     <client-only>
-    <v-btn text icon class="hidden-md-and-up" @click="flipSidebarVisibility">
+    <v-btn text icon class="hidden-lg-and-up" @click="flipSidebarVisibility">
       <TreeShakenIcon icon="mdi-menu" />
     </v-btn>
     <v-btn @click="flipSettingsDialogVisibility">

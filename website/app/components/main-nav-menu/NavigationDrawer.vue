@@ -1,7 +1,7 @@
 <template>
   <v-navigation-drawer
     v-model="sidebarVisible"
-    class="hidden-md-and-up"
+    class="hidden-lg-and-up"
     app
     location="right"
     temporary
