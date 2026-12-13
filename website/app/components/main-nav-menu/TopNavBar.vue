@@ -21,6 +21,10 @@
     <v-toolbar-items class="hidden-sm-and-down">
       <MainNavMenuBlog />
       <MainNavMenuAbout />
+      <v-btn text :to="projects.projectsPath">
+        <TreeShakenIcon :icon="projects.icon" class="mr-2" />
+        {{ projects.projectsText }}
+      </v-btn>
       <MainNavMenuLegal />
       <MainNavMenuContact />
       <v-btn text to="/search">
@@ -54,6 +58,7 @@ import MainNavMenuContact from './Contact.vue';
 import BookmarksNavButton from './BookmarksNavButton.vue';
 import settings from '../settings.vue';
 const appTitle = globalDataStore.appTitle;
+const projects = navigationStore.projects;
 function flipSidebarVisibility() {
   navigationStore.flipSidebarVisibility();
 };

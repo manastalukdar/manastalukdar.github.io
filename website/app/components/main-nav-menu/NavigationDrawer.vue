@@ -41,6 +41,15 @@
       </v-list-group>
 
       <div class="px-0">
+        <v-list-item nuxt :to="projects.projectsPath">
+          <template v-slot:prepend>
+            <TreeShakenIcon :icon="projects.icon" class="mr-4" />
+          </template>
+          <v-list-item-title>{{ projects.projectsText }}</v-list-item-title>
+        </v-list-item>
+      </div>
+
+      <div class="px-0">
         <v-list-item nuxt :to="legalPath">
           <template v-slot:prepend>
             <TreeShakenIcon icon="mdi-gavel" class="mr-4" />
@@ -96,6 +105,7 @@ import TreeShakenIcon from '@/components/TreeShakenIcon.vue';
 const navigationStore = useNavigationStore();
 const blogText = navigationStore.blog.blogText;
 const aboutText = navigationStore.about.aboutText;
+const projects = navigationStore.projects;
 const legalText = navigationStore.legal.legalText;
 const legalPath = navigationStore.legal.legalPath;
 const contactText = navigationStore.contact.contactText;

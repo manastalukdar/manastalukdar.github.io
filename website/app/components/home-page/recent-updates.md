@@ -1,5 +1,5 @@
 #### Work
 
-Currently working on a few ideas that may lead to new products or opportunities.
+My co-founder and I successfully closed the pre-seed round for Serious AI. Current focus on growing the company's footprint by continuing to build the leading industrial AI platform.
 
 #### Other

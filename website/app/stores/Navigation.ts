@@ -218,6 +218,11 @@ const initialState = () => ({
       },
     ],
   },
+  projects: {
+    projectsText: 'Projects',
+    icon: 'mdi-rocket-launch',
+    projectsPath: '/projects/',
+  },
   legal: {
     legalText: 'Legal',
     icon: 'mdi-gavel',

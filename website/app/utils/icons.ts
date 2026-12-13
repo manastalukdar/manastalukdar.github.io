@@ -54,6 +54,7 @@ import {
 
   // Navigation drawer specific icons
   mdiGavel,
+  mdiRocketLaunch,
   mdiMail,
   
   // Menu navigation icons
@@ -199,6 +200,7 @@ export const iconMap = {
   
   // Legal & Contact
   'gavel': mdiGavel,
+  'rocket-launch': mdiRocketLaunch,
   'mail': mdiMail,
   'email-box': mdiEmailBox,
   
@@ -334,6 +336,7 @@ export {
   mdiDownload,
   mdiOpenInNew,
   mdiGavel,
+  mdiRocketLaunch,
   mdiMail,
   mdiMenuLeft,
   mdiMenuRight,

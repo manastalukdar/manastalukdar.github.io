@@ -451,6 +451,7 @@ export default defineNuxtConfig({
     '/about/**': { prerender: true },
     '/contact/**': { prerender: true },
     '/legal/**': { prerender: true },
+    '/projects/**': { prerender: true },
     '/search/**': { prerender: true },
     '/bookmarks/**': { prerender: true },
 
