@@ -5,7 +5,7 @@
  https://opensource.org/licenses/MIT
 -->
 
-<!-- [**Note**: I am not looking for any new opportunity at this time, but please feel free to reach out to make a connection.] -->
+[**Note**: I am not looking for any new opportunity at this time, but please feel free to reach out to make a connection.]
 
 ### What I bring to the table?
 
@@ -30,7 +30,7 @@
 
 ### What would interest me?
 
-- A role heading the engineering organization for an earlier stage startup <!--(ideally series A or B)--> with growth trajectory. This includes SVP and CTO roles.
+- CTO / co-founder roles.
 - Solving problems broadly at the intersection of **AI/ML and large-scale systems**.
 - Working with people who value hard work, integrity, trust and mutual respect.
 - The reward of going on a journey towards collective accomplishment.
@@ -38,10 +38,10 @@
 ### What compensation package am I hoping for?
 
 - Cash component that will allow me to keep paying bills. I may be willing to take a base pay cut depending on other variables.
-- An annual bonus at 25-30% of base pay.
-- An options package at an attractive strike price and exercise timeline. **Note**: If the startup is still in seed round, I would expect attractive percentage equity.
-- Additional annual performance based stock grants.
-<!-- - Stock grants vesting cycle being over 4 years. One year initial vesting cliff is acceptable if subsequent vests happen every month or with each pay cycle.
+- An annual bonus at 25-30% of base pay. Open to discussion based on funding.
+- Attractive percentage equity.
+<!-- - Additional annual performance based stock grants.
+- Stock grants vesting cycle being over 4 years. One year initial vesting cliff is acceptable if subsequent vests happen every month or with each pay cycle.
 - Nice to haves:
   - 401(k) matching.
   - Support / reimbursement for membership of professional organizations such as IEEE, ACM, etc.
