@@ -1,4 +1,3 @@
-- [Selected personal projects](/projects/): [VajraDB](https://vajradb.github.io), [Trailboss](https://trailboss-ai.github.io).
 - Work experience [highlights](/about/professional/highlights/) and general [interests](/about/interests/).
 - [Honors](/about/honors/).
 - [Services](/about/services/).
