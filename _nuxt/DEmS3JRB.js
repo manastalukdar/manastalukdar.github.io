@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Q as e,bt as t,vt as n}from"./oDLFmC-a.js";import{N as r}from"./B_vXWtdu.js";var i=r({eager:Boolean},`lazy`);function a(r,i){let a=n(!1),o=t(()=>a.value||r.eager||i.value);return e(i,()=>a.value=!0),{isBooted:a,hasContent:o,onAfterLeave:function(){r.eager||(a.value=!1)}}}export{a as n,i as t};

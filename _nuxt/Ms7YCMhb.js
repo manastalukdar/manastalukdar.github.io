@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{n}from"./DhyNkYq2.js";import{ht as t}from"./oDLFmC-a.js";var e=n(`GlobalData`,()=>{let n=t(`Manas Talukdar`),e=t(`Manas Talukdar`),r=t(`Manas Talukdar | AI, Agents, Data`),i=t(`2018`),a=t(new Date().getFullYear()),o=t(``);return{appTitle:n,appOwner:e,homepageTitle:r,copyrightStartYear:i,copyrightEndYear:a,currentPageName:o,setCurrentPageName:function(n){o.value=n}}});export{e as t};

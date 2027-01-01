@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{L as e,bt as t,mt as n,vt as r}from"./oDLFmC-a.js";function i(){let i=r(!1);return e(()=>{window.requestAnimationFrame(()=>{i.value=!0})}),{ssrBootStyles:t(()=>i.value?void 0:{transition:`none !important`}),isBooted:n(i)}}export{i as t};
