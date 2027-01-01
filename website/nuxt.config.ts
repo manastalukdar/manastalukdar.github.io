@@ -55,6 +55,14 @@ export default defineNuxtConfig({
 
     head: {
       // title: pkg.name,
+      style: [
+        {
+          // Fix Vuetify's layer order before any stylesheet loads: component CSS can load
+          // ahead of entry.css, which would let Vuetify's reset override its components.
+          innerHTML: '@layer vuetify-core, vuetify-components, vuetify-overrides, vuetify-utilities, vuetify-final;',
+          tagPriority: 'critical',
+        },
+      ],
       meta: [
         {
           charset: 'utf-8',

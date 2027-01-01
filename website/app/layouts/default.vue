@@ -113,6 +113,8 @@ a:active {
   padding: var(--space-m);
 }
 svg[id^='mermaid-'] {
+  /* mermaid's default navy lines vanish on dark themes */
+  --mermaid-lineColor: rgb(var(--v-theme-on-cardColor));
   display: block;
   max-width: 100%;
   margin-left: auto;
